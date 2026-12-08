@@ -78,7 +78,7 @@ nis_design <-
 				( p_numdtp >= 4 )
 
 			)
-			
+
 	)
 sum( weights( nis_design , "sampling" ) != 0 )
 
